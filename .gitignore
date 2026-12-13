@@ -221,3 +221,31 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ==================================
+# Marketing AI Agent - Project Rules
+# ==================================
+
+# API credentials
+.env.*
+!.env.example
+
+# Private HackerRank challenge dataset
+/dataset/*
+!/dataset/README.md
+
+# Generated predictions
+/predictions.csv
+/output.csv
+/sample_predictions.csv
+/case01.csv
+
+# Agent traces and cache
+/code/traces/
+/code/cache/
+
+# Python environments
+.venv/
+
+# IDE settings
+.vscode/
